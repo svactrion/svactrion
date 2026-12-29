@@ -10,7 +10,7 @@ I do the research, write the PRD and decide what gets built and why. AI coding a
 
 [Website](https://ahmettayfur.com) · [LinkedIn](https://www.linkedin.com/in/ahmettayfur/) · [Medium](https://ahmet-tayfur.medium.com/) · [Email](mailto:support@ahmettayfur.com)
 
-## Live on the App Store
+## Products
 
 | | Product | What it does | Built with |
 |:-:|---|---|---|
@@ -19,15 +19,12 @@ I do the research, write the PRD and decide what gets built and why. AI coding a
 | <img src="https://ahmettayfur.com/img/birdperch-icon-112.png" width="48" alt=""> | **[BirdPerch](https://ahmettayfur.com/products/birdperch/)**<br>[App Store](https://apps.apple.com/us/app/id6824694714) | Daily bird care, a photo album and your own bird in 3D | SwiftUI, RealityKit, Claude API |
 | <img src="https://ahmettayfur.com/img/hemdem-icon-112.png" width="48" alt=""> | **[Hemdem](https://ahmettayfur.com/products/hemdem/)**<br>[App Store](https://apps.apple.com/us/app/id6826042840) | Ad-free prayer times, and an alarm that stops only after a short task | SwiftUI, AlarmKit, WidgetKit |
 | <img src="https://ahmettayfur.com/img/ruler-of-ages-icon-112.png" width="48" alt=""> | **[Ruler of Ages](https://ahmettayfur.com/products/rulerofages/)**<br>[App Store](https://apps.apple.com/app/id6847898556) · [Play in browser](https://ahmettayfur.com/products/ruler-of-ages/) | A lane-based strategy game across eight ages, with online duels | TypeScript, Phaser, Capacitor |
-
-## Coming soon
-
-- **[PaceKick](https://ahmettayfur.com/products/pacekick/)**: a pace coach for iPhone and Apple Watch that gets your workout done on time
-- **[Unlull](https://ahmettayfur.com/products/unlull/)**: locks the apps that eat your time and opens them after a short task
-- **[Grumble Isle](https://ahmettayfur.com/products/grumble-isle/)**: a balance game about building a town on a floating island
-- **[Pocket Finds](https://ahmettayfur.com/products/pocket-finds/)**: turns pocket change into a U.S. quarter collection
-- **[Halfwink](https://ahmettayfur.com/products/halfwink/)**: splits a newborn's night into shifts, so each person gets one long stretch of sleep
-- **[Snudge](https://ahmettayfur.com/products/snudge/)**: the phone hears the snoring, the watch taps the snorer's wrist
+| <img src="https://ahmettayfur.com/img/pacekick-icon-112.png" width="48" alt=""> | **[PaceKick](https://ahmettayfur.com/products/pacekick/)**<br>[Product page](https://ahmettayfur.com/products/pacekick/) | A pace coach for iPhone and Apple Watch that gets your workout done on time | SwiftUI, HealthKit, WatchConnectivity |
+| <img src="https://ahmettayfur.com/img/unlull-icon-112.png" width="48" alt=""> | **[Unlull](https://ahmettayfur.com/products/unlull/)**<br>[Product page](https://ahmettayfur.com/products/unlull/) | Locks the apps that eat your time and opens them after a short task | SwiftUI, Screen Time API |
+| <img src="https://ahmettayfur.com/img/grumble-isle-icon-112.png" width="48" alt=""> | **[Grumble Isle](https://ahmettayfur.com/products/grumble-isle/)**<br>[Product page](https://ahmettayfur.com/products/grumble-isle/) | A balance game about building a town on a floating island | SwiftUI, Three.js |
+| <img src="https://ahmettayfur.com/img/pocket-finds-icon-112.png" width="48" alt=""> | **[Pocket Finds](https://ahmettayfur.com/products/pocket-finds/)**<br>[Product page](https://ahmettayfur.com/products/pocket-finds/) | Turns pocket change into a U.S. quarter collection | SwiftUI, Vision, SceneKit |
+| <img src="https://ahmettayfur.com/img/halfwink-icon-112.png" width="48" alt=""> | **[Halfwink](https://ahmettayfur.com/products/halfwink/)**<br>[Product page](https://ahmettayfur.com/products/halfwink/) | Splits a newborn's night into shifts, so each person gets one long stretch of sleep | SwiftUI, AlarmKit, CloudKit |
+| <img src="https://ahmettayfur.com/img/snudge-icon-112.png" width="48" alt=""> | **[Snudge](https://ahmettayfur.com/products/snudge/)**<br>[Product page](https://ahmettayfur.com/products/snudge/) | The phone hears the snoring, the watch taps the snorer's wrist | SwiftUI, Sound Analysis, WatchConnectivity |
 
 ## What I work with
 
